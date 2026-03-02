@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --color-white: #fff;
+    --color-red: #e63636;
+    --color-dark1: #181818;
+    --color-dark2: #1e1e1e;
+    --color-brown1: #d8d0c8;
+    --color-red2:#76323f;
+    --color-brown2:#997754;
+    --color-grey1: #dcdcdc;
+    --color-gray2:#565757;
+
+}
+
+body{
+    background-color: var(--color-brown1);
+    height: 100vh;
+    font-family: "Lato", sans-serif;
+}
+
+/* Cabeçalho Padrão */
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: nowrap;
+    padding: .8rem;
+    background-color: var(--color-white);
+    min-height: 50px;
+}
+.box-img-header{
+    height: 100%;
+}
+
+.img-logo{
+    max-width: 200px;
+    height: 100%;
+}
+
+/* Cabeçalho  + Pagina Inicial */
+nav{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-links{
+    text-decoration: none;
+    color: var(--color-gray2);
+}
+
+.nav-links:hover{
+    color: var(--color-red2);
+    transition: .4s;
+    text-decoration: underline;
+}
+.box-btn-actions{
+    display: flex;
+    gap: 1rem;
+}
+
+button,.link-action{
+    padding: .6rem;
+    font-size: .9rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.btn-action{
+    background-color: transparent;
+    border: 1px solid var(--color-gray2);
+    color: var(--color-gray2);
+}
+
+.btn-action:hover{
+    background-color: var(--color-dark2);
+    border: 1px solid var(--color-dark2);
+    color: var(--color-white);
+}
+
+.link-action{
+    text-decoration: none;
+    width: 200px;
+    text-align: center;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.section{
+    padding: 4rem;
+}
+
+.first-section{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 2rem;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: 650px;
+}
+
+.first-section > div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-height: 300px;
+}
+
+h1{
+    font-size: 4rem;
+    color: var(--color-gray2);
+}
+
+strong{
+    color: var(--color-red2);
+}
+
+.first-section p{
+    color: var(--color-gray2);
+}
+
+.box-img-main{
+    max-width: 400px;
+    padding: 1rem;
+}
+
+.img-profile{
+    border-radius: 50%;
+    width: 100%
+}
+
+.second-section, .fourth-section{
+    background-color: var(--color-brown2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.second-section ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.second-section ul li{
+    color: var(--color-dark1);
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.second-section ul li:hover{
+    color: var(--color-gray2);
+    transition: .4s;
+    cursor: pointer;
+}
+
+.title{
+    color: var(--color-gray2);
+    font-size: 20px;
+    padding: .8rem;
+}
+
+.third-sextion{
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    padding: 4rem;
+}
+
+.third-sextion > div{
+    display: flex;
+    gap: 4rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.third-sextion > div img{
+    width: 200px;
+    border-radius: 10px;
+}
+
+.third-sextion > div p{
+    max-width: 600px;
+    color: var(--color-gray2);
+    text-align: justify;
+}
+
+footer{
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+footer > div{
+    justify-content: center;
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/* Página do Formulario */
+.results{
+    font-size: 25px;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+    
+}
+.content form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.span-required{
+    font-size: 10px;
+    margin: 3px 0 0 1px;
+    color: var(--color-red);
+    display: none;
+}
+
+.inputs{
+    padding: 8px 5px;
+    outline: none;
+    border-radius: 5px;
+    background-color: var(--color-white);
+    border: 2px solid var(--color-brown1);
+    color: var(--color-red2);
+    width: 100%;
+    box-sizing: border-box;
+    transition: 3s;
+}
+
+.inputs:focus{
+    border-color: var(--color-brown);
+}
+
+.box-select{
+    display: flex;
+    justify-content: space-evenly;
+    font-weight: bold;
+    gap: 1rem;
+}
+
+.form-submit{
+    padding: 1rem;
+    font-size: 1rem;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+    background-color: var(--color-red2);
+    color: var(--color-white);
+    cursor: pointer;
+    transition: 3s;
+    width: auto;
+    display: inline-block;
+    cursor: pointer;
+    margin-top: 25px;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-left: 15px;
+    padding: 15px 39px;
+
+}
+
+.form-submit:hover{
+    background-color: var(--color-brown2);
+}
+
+/* Estilo do resultado enviado pelo formulário */
+.box-resultado {
+    background-color: var(--color-white);
+    border: 2px solid var(--color-brown2);
+    border-radius: 8px;
+    padding: 2rem;
+    margin: 2rem auto;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    color: var(--color-gray2);
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+}
+
+.box-resultado p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.box-resultado p span {
+    font-weight: bold;
+    color: var(--color-red2);
+}
+
+/* Pagina Sobre */
+.texto-principal{
+    max-width: 1200px;
+    color: var(--color-gray2);
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+/* Responsividade */ 
+@media screen and (max-width: 576px){
+    .box-select{
+        flex-direction: column;
+        gap: 5px;
+    }
+}

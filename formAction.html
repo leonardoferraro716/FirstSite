@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Leonardo Ferraro">
+    <title>Dados do Formulario</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+<body>
+    <!--  Cabeçalho  -->
+    <header>
+        <div class="box-img-header">
+            <img class="img-logo" src="img/logo.png" alt="logo">
+        </div>
+        <div class="box-btn-actions">
+           <a href="index.html"><button class="btn-action">Página Inicial</button></a>
+            <a href="about.html"><button class="btn-action">Sobre</button></a>
+        </div>
+    </header>
+    
+    <!--  Dados do Usuario  -->
+    <form class="form-action">
+        <div class="results">
+            <div id="resultado" class="box-resultado"></div> 
+        </div>
+    </form>
+</body>
+
+<!--  Dados do Usuario  -->
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const nome = urlParams.get('nome');
+    const email = urlParams.get('email');
+    const celular = urlParams.get('celular');
+    const descricao = urlParams.get('descricao');
+
+    const resultado = document.getElementById('resultado');
+    resultado.innerHTML = `
+    <p><span>Dados do Usuario:</span></p>
+    <p><span>Nome:</span> ${nome}</p>
+    <p><span>Email:</span> ${email}</p>
+    <p><span>Celular:</span> ${celular}</p>
+    <p><span>Descrição:</span> ${descricao}</p>
+    `;
+</script>
+<script src="script/script.js"></script>
+</html>
